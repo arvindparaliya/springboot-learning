@@ -1,0 +1,60 @@
+# Maven build
+target/
+pom.xml.tag 
+pom.xml.releaseBackup
+pom.xml.versionBackup
+pom.xml.next
+release.property
+
+# Maven Wrapper
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+
+# Build tools
+build/
+bin/
+.gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Compiled files
+*.class
+*.war
+*.ear
+*.jar
+
+# Spring Boot specific
+# (These may appear if you package your app)
+*.db
+*.h2.db
+*.mv.db
+*.trace.db
+
+# Ignore generated META-INF / WEB-INF
+target/META-INF/
+target/WEB-INF/
+bin/META-INF/
+bin/WEB-INF/

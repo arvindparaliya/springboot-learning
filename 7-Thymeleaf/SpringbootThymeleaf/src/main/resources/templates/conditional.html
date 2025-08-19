@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"  xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Conditional</title>
+</head>
+<body>
+
+   <h2>Conditional (th:if) </h2>
+   <p th:if="${Number1 >Number2}">
+		<span th:text="${Number1} + ' is greater than ' + ${Number2}"></span>
+   </p>
+   <p th:if="${Number2 > Number1}">
+		<span th:text="${Number2} + ' is greater than ' + ${Number1}"></span>
+   </p>
+	
+</body>
+</html>

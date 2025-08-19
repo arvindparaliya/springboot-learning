@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"  xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Loop</title>
+</head>
+<body>
+
+   <h2>Loop (th:each)</h2>
+   
+   <ul>
+		<li th:each="no : ${modelNumbers}">
+			<span th:text="${no}"></span>
+		</li>
+   </ul>
+	
+</body>
+</html>
